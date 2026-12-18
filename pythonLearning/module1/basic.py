@@ -1,0 +1,2 @@
+s='shammo'
+print(s)
