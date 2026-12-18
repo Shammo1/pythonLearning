@@ -1,2 +1,0 @@
-s='shammo'
-print(s)
