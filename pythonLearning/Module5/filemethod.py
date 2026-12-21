@@ -1,0 +1,20 @@
+# f=open("new.txt","r")
+# data=f.readline()
+# print(data)
+# line2=f.readline()
+# print(line2)
+# line3=f.readline()
+# print(line3)
+# line4=f.readline()
+# print(line4)
+# line5=f.readline()
+# print(line5)
+
+# f=open("new.txt","a")
+# f.write("new line is written by the coder")
+# f.close()
+# f=open("new.txt","r")
+# #print(f.read())
+
+import os
+os.remove("new.txt")
